@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+FlowStudio.exe
+.env
+settings.json
+output/
+diagnostics/
+*.mp4
+*.mp3
+*.wav
