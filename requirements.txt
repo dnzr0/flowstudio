@@ -1,0 +1,3 @@
+playwright>=1.40       # drives Chrome/Edge (the program uses your installed browser, nothing is downloaded)
+requests>=2.31
+imageio-ffmpeg>=0.5    # bundled ffmpeg for stitching; not needed if ffmpeg is already installed
